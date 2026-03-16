@@ -1,0 +1,3 @@
+AI - Artificial Intelligence
+ML - Machine Learning
+OOP - Object Oriented Programming
